@@ -1,1 +1,8 @@
-# Openclaw Project by Mael 229\n\nIni adalah repositori untuk project Openclaw saya. Mari kita bangun sesuatu yang keren di sini! 🐾
+# Openclaw Repository
+
+Halo! Ini adalah repositori Openclaw milik Mael.
+Bersama dengan AI Engineer Malcu 🦾, kami akan mengembangkan proyek ini.
+
+---
+
+Selamat datang dan semoga sukses!
